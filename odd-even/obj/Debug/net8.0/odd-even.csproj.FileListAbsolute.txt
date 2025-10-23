@@ -1,0 +1,14 @@
+C:\Users\kraiz\OneDrive - Ozarks Technical Community College\odd-even\bin\Debug\net8.0\odd-even.exe
+C:\Users\kraiz\OneDrive - Ozarks Technical Community College\odd-even\bin\Debug\net8.0\odd-even.deps.json
+C:\Users\kraiz\OneDrive - Ozarks Technical Community College\odd-even\bin\Debug\net8.0\odd-even.runtimeconfig.json
+C:\Users\kraiz\OneDrive - Ozarks Technical Community College\odd-even\bin\Debug\net8.0\odd-even.dll
+C:\Users\kraiz\OneDrive - Ozarks Technical Community College\odd-even\bin\Debug\net8.0\odd-even.pdb
+C:\Users\kraiz\OneDrive - Ozarks Technical Community College\odd-even\obj\Debug\net8.0\odd-even.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kraiz\OneDrive - Ozarks Technical Community College\odd-even\obj\Debug\net8.0\odd-even.AssemblyInfoInputs.cache
+C:\Users\kraiz\OneDrive - Ozarks Technical Community College\odd-even\obj\Debug\net8.0\odd-even.AssemblyInfo.cs
+C:\Users\kraiz\OneDrive - Ozarks Technical Community College\odd-even\obj\Debug\net8.0\odd-even.csproj.CoreCompileInputs.cache
+C:\Users\kraiz\OneDrive - Ozarks Technical Community College\odd-even\obj\Debug\net8.0\odd-even.dll
+C:\Users\kraiz\OneDrive - Ozarks Technical Community College\odd-even\obj\Debug\net8.0\refint\odd-even.dll
+C:\Users\kraiz\OneDrive - Ozarks Technical Community College\odd-even\obj\Debug\net8.0\odd-even.pdb
+C:\Users\kraiz\OneDrive - Ozarks Technical Community College\odd-even\obj\Debug\net8.0\odd-even.genruntimeconfig.cache
+C:\Users\kraiz\OneDrive - Ozarks Technical Community College\odd-even\obj\Debug\net8.0\ref\odd-even.dll
